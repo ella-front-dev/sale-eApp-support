@@ -37,6 +37,13 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# Claude Code 하네스 (개인 설정·금지어 목록은 커밋하지 않음)
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+.claude/forbidden-terms.local.txt
+
 # vercel
 .vercel
 
